@@ -1,0 +1,15 @@
+{
+  "name": "systemsbyao",
+  "local_port": 58535,
+  "entrypoint": "bun run dev",
+  "publish": {
+    "label": "systemsbyao",
+    "type": "http",
+    "entrypoint": "bun run prod",
+    "published_port": 58444,
+    "env": {
+      "NODE_ENV": "production",
+      "ZO_CLIENT_IDENTITY_TOKEN": "none"
+    }
+  }
+}
